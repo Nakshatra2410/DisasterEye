@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Datasets & large binary artifacts (never commit raw/processed imagery or weights)
+dataset/raw/*
+!dataset/raw/.gitkeep
+dataset/processed/*
+!dataset/processed/.gitkeep
+dataset/train/*
+!dataset/train/.gitkeep
+dataset/validation/*
+!dataset/validation/.gitkeep
+dataset/test/*
+!dataset/test/.gitkeep
+
+# Model checkpoints & logs
+model_checkpoints/*.pth
+model_checkpoints/*.pt
+model_checkpoints/*.onnx
+model_checkpoints/*.ckpt
+runs/
+mlruns/
+
+# Generated runtime uploads, outputs, and PDF reports
+backend/storage/
+reports/*.pdf
+!reports/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
