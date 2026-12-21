@@ -19,7 +19,7 @@ python-multipart>=0.0.12
 # --- Deep Learning & Computer Vision ---
 torch>=2.4.0
 torchvision>=0.19.0
-numpy>=1.26.4,<2.3.0
+numpy>=1.26.4
 opencv-python>=4.10.0
 albumentations>=1.4.18
 scikit-learn>=1.5.2

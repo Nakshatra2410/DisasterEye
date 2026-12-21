@@ -1,0 +1,241 @@
+{
+  "extracted_dir": "D:\\DisasterEye_Data\\extracted",
+  "splits": [
+    {
+      "split": "test",
+      "total_png_files": 1866,
+      "total_json_files": 1866,
+      "unique_pair_ids": 933,
+      "complete_image_pairs": 933,
+      "complete_labeled_pairs": 933,
+      "missing_pre_img": 0,
+      "missing_post_img": 0,
+      "missing_post_lbl": 0,
+      "unrecognized_images": [],
+      "image_dimensions_checked": {
+        "1024x1024 (RGB)": 1866
+      },
+      "corrupt_images_count": 0,
+      "corrupt_images_sample": [],
+      "dimension_mismatches_count": 0,
+      "disaster_events": {
+        "guatemala-volcano": 5,
+        "hurricane-florence": 108,
+        "hurricane-harvey": 108,
+        "hurricane-matthew": 73,
+        "hurricane-michael": 98,
+        "mexico-earthquake": 38,
+        "midwest-flooding": 80,
+        "palu-tsunami": 42,
+        "santa-rosa-wildfire": 74,
+        "socal-fire": 307
+      },
+      "disaster_types": {
+        "earthquake": 38,
+        "fire": 381,
+        "flooding": 296,
+        "tsunami": 42,
+        "volcano": 5,
+        "wind": 171
+      },
+      "damage_class_counts": {
+        "minor-damage": 4798,
+        "destroyed": 3775,
+        "un-classified": 1012,
+        "no-damage": 41427,
+        "major-damage": 3850
+      },
+      "feature_type_counts": {
+        "building": 54862
+      },
+      "empty_post_label_tiles": 181,
+      "invalid_wkt_count": 0,
+      "sample_json_schema": {
+        "top_level_keys": [
+          "features",
+          "metadata"
+        ],
+        "metadata": {
+          "sensor": "WORLDVIEW03_VNIR",
+          "provider_asset_type": "WORLDVIEW03_VNIR",
+          "gsd": 1.4085245,
+          "capture_date": "2018-06-22T16:55:40.000Z",
+          "off_nadir_angle": 21.97336,
+          "pan_resolution": 0.35173947,
+          "sun_azimuth": 58.571484,
+          "sun_elevation": 71.182274,
+          "target_azimuth": 314.29373,
+          "disaster": "guatemala-volcano",
+          "disaster_type": "volcano",
+          "catalog_id": "104001003E575F00",
+          "original_width": 1024,
+          "original_height": 1024,
+          "width": 1024,
+          "height": 1024,
+          "id": "MjU0NzE2Nw.m-DFlxQeMVNP1AiBYflHzPY-lgA",
+          "img_name": "guatemala-volcano_00000003_post_disaster.png"
+        },
+        "features_keys": [
+          "lng_lat",
+          "xy"
+        ],
+        "sample_xy_feature": {
+          "properties": {
+            "feature_type": "building",
+            "subtype": "minor-damage",
+            "uid": "88703461-a33d-4327-9244-a0d4e2242ede"
+          },
+          "wkt": "POLYGON ((452.9629646916362 86.81005767060303, 490.8200366918895 90.17953528341397, 489.4326047321368 117.9281744461754, 483.8828768985862 117.9281744466502, 483.0900586383122 135.3701762054355, 462.4767838315423 135.3701762049607, 462.2785792676607 130.4150620678037, 452.3683509950063 129.424039241037, 452.5665555593626 117.5317653150889, 434.7281446704362 116.3425379223041, 435.7191674981527 98.30592246641427, 448.9988733845685 99.29694529460532, 448.9988733819571 94.73824028853485, 452.1701464292256 94.73824028853485, 452.9629646916362 86.81005767060303))"
+        },
+        "sample_lng_lat_feature": {
+          "properties": {
+            "feature_type": "building",
+            "subtype": "minor-damage",
+            "uid": "88703461-a33d-4327-9244-a0d4e2242ede"
+          },
+          "wkt": "POLYGON ((-90.83554484998086 14.43845885230631, -90.83537287728352 14.4384423422973, -90.83538037422657 14.43831945352924, -90.83540560603248 14.43831968526952, -90.83540995792454 14.43824243758745, -90.83550367603263 14.43824329830721, -90.83550436486316 14.43826526135382, -90.83554937919234 14.43827006610289, -90.83554796853291 14.43832274927794, -90.83562901982741 14.43832876323568, -90.83562374139244 14.43840863722861, -90.83556340771383 14.43840369180101, -90.83556321239615 14.43842389019052, -90.83554879421308 14.43842375777654, -90.83554484998086 14.43845885230631))"
+        }
+      }
+    },
+    {
+      "split": "train",
+      "total_png_files": 5598,
+      "total_json_files": 5598,
+      "unique_pair_ids": 2799,
+      "complete_image_pairs": 2799,
+      "complete_labeled_pairs": 2799,
+      "missing_pre_img": 0,
+      "missing_post_img": 0,
+      "missing_post_lbl": 0,
+      "unrecognized_images": [],
+      "image_dimensions_checked": {
+        "1024x1024 (RGB)": 5598
+      },
+      "corrupt_images_count": 0,
+      "corrupt_images_sample": [],
+      "dimension_mismatches_count": 0,
+      "disaster_events": {
+        "guatemala-volcano": 18,
+        "hurricane-florence": 319,
+        "hurricane-harvey": 319,
+        "hurricane-matthew": 238,
+        "hurricane-michael": 343,
+        "mexico-earthquake": 121,
+        "midwest-flooding": 279,
+        "palu-tsunami": 113,
+        "santa-rosa-wildfire": 226,
+        "socal-fire": 823
+      },
+      "disaster_types": {
+        "earthquake": 121,
+        "fire": 1049,
+        "flooding": 917,
+        "tsunami": 113,
+        "volcano": 18,
+        "wind": 581
+      },
+      "damage_class_counts": {
+        "no-damage": 117426,
+        "minor-damage": 14980,
+        "destroyed": 13227,
+        "major-damage": 14161,
+        "un-classified": 2993
+      },
+      "feature_type_counts": {
+        "building": 162787
+      },
+      "empty_post_label_tiles": 516,
+      "invalid_wkt_count": 0,
+      "sample_json_schema": {
+        "top_level_keys": [
+          "features",
+          "metadata"
+        ],
+        "metadata": {
+          "sensor": "WORLDVIEW03_VNIR",
+          "provider_asset_type": "WORLDVIEW03_VNIR",
+          "gsd": 1.4085245,
+          "capture_date": "2018-06-22T16:55:40.000Z",
+          "off_nadir_angle": 21.97336,
+          "pan_resolution": 0.35173947,
+          "sun_azimuth": 58.571484,
+          "sun_elevation": 71.182274,
+          "target_azimuth": 314.29373,
+          "disaster": "guatemala-volcano",
+          "disaster_type": "volcano",
+          "catalog_id": "104001003E575F00",
+          "original_width": 1024,
+          "original_height": 1024,
+          "width": 1024,
+          "height": 1024,
+          "id": "MjU0NzE2NA.73QhG8U-LJLGkyNS0FB24X8vQS8",
+          "img_name": "guatemala-volcano_00000000_post_disaster.png"
+        },
+        "features_keys": [
+          "lng_lat",
+          "xy"
+        ],
+        "sample_xy_feature": {
+          "properties": {
+            "feature_type": "building",
+            "subtype": "no-damage",
+            "uid": "486b0813-ecd2-4b84-856c-9c0e42156953"
+          },
+          "wkt": "POLYGON ((532.1863714054954 165.9824503000504, 548.6019827848852 224.1613082732768, 446.2458177229872 264.4761185678668, 440.6934785817455 249.7503495372735, 425.9677095499687 253.1300342329752, 420.8981825090282 232.3691139606, 437.5551999358392 227.0581808684396, 431.2786426428399 201.2277335525121, 532.1863714054954 165.9824503000504))"
+        },
+        "sample_lng_lat_feature": {
+          "properties": {
+            "feature_type": "building",
+            "subtype": "no-damage",
+            "uid": "486b0813-ecd2-4b84-856c-9c0e42156953"
+          },
+          "wkt": "POLYGON ((-90.81544679490855 14.39086318334812, -90.81537467350067 14.39060467857134, -90.81584174451893 14.39043032647906, -90.81586635209965 14.39049581582557, -90.81593344431286 14.39048145754227, -90.81595559689623 14.39057367091926, -90.81587964155047 14.39059650626524, -90.81590706308843 14.39071123556855, -90.81544679490855 14.39086318334812))"
+        }
+      }
+    }
+  ],
+  "geotransforms": {
+    "found": true,
+    "files": [
+      {
+        "name": "xview_geotransforms.json",
+        "entry_count": 22068,
+        "sample": {
+          "guatemala-volcano_00000020_pre_disaster.png": [
+            [
+              -90.82307020932015,
+              4.488628277641187e-06,
+              0.0,
+              14.414359902299086,
+              0.0,
+              -4.488628277641187e-06
+            ],
+            "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]]"
+          ],
+          "guatemala-volcano_00000020_post_disaster.png": [
+            [
+              -90.82307020932015,
+              4.488628277641187e-06,
+              0.0,
+              14.414359902299086,
+              0.0,
+              -4.488628277641187e-06
+            ],
+            "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]]"
+          ],
+          "guatemala-volcano_00000022_pre_disaster.png": [
+            [
+              -90.84656734507239,
+              4.488484900944135e-06,
+              0.0,
+              14.391883642640861,
+              0.0,
+              -4.488484900944135e-06
+            ],
+            "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]]"
+          ]
+        }
+      }
+    ]
+  }
+}
