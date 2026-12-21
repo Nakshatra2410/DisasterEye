@@ -1,0 +1,192 @@
+{
+  "tile_size": 512,
+  "val_ratio": 0.15,
+  "seed": 42,
+  "leakage_verified_zero_overlap": true,
+  "recommended_class_weights_0_to_4": [
+    1.0,
+    4.5715,
+    13.4213,
+    11.7421,
+    16.869
+  ],
+  "splits": {
+    "train": {
+      "split": "train",
+      "parent_image_pairs": 2379,
+      "total_tiles": 9516,
+      "tiles_with_buildings": 5816,
+      "tiles_with_damage": 3316,
+      "empty_tiles": 3700,
+      "manifest_path": "D:\\DisasterEye_Data\\processed\\manifests\\train_manifest.csv",
+      "polygon_counts": {
+        "no-damage": 102792,
+        "minor-damage": 12728,
+        "major-damage": 11856,
+        "destroyed": 11716,
+        "un-classified": 2572
+      },
+      "invalid_polygons": 0,
+      "pixel_distribution": {
+        "background": {
+          "pixels": 2343006143,
+          "pct_valid": 93.9701
+        },
+        "no-damage": {
+          "pixels": 112111550,
+          "pct_valid": 4.4964
+        },
+        "minor-damage": {
+          "pixels": 13007136,
+          "pct_valid": 0.5217
+        },
+        "major-damage": {
+          "pixels": 16993538,
+          "pct_valid": 0.6816
+        },
+        "destroyed": {
+          "pixels": 8233725,
+          "pct_valid": 0.3302
+        },
+        "un-classified": {
+          "pixels": 1210212,
+          "pct_of_all": 0.0485
+        }
+      },
+      "raw_pixel_counts_0_to_4": [
+        2343006143,
+        112111550,
+        13007136,
+        16993538,
+        8233725
+      ],
+      "audit": {
+        "gsd_min": 1.2525,
+        "gsd_max": 3.1467,
+        "gsd_mean": 2.2928,
+        "mean_abs_illum_diff_rgb": 7.37,
+        "pairs_with_gt_1pct_nodata": 442,
+        "geotransform_origin_shift_zero_count": 2379,
+        "geotransform_origin_shift_nonzero_count": 0
+      }
+    },
+    "validation": {
+      "split": "validation",
+      "parent_image_pairs": 420,
+      "total_tiles": 1680,
+      "tiles_with_buildings": 1033,
+      "tiles_with_damage": 579,
+      "empty_tiles": 647,
+      "manifest_path": "D:\\DisasterEye_Data\\processed\\manifests\\val_manifest.csv",
+      "polygon_counts": {
+        "no-damage": 14634,
+        "minor-damage": 2252,
+        "major-damage": 2305,
+        "destroyed": 1511,
+        "un-classified": 421
+      },
+      "invalid_polygons": 0,
+      "pixel_distribution": {
+        "background": {
+          "pixels": 416589608,
+          "pct_valid": 94.67
+        },
+        "no-damage": {
+          "pixels": 16124266,
+          "pct_valid": 3.6642
+        },
+        "minor-damage": {
+          "pixels": 2928467,
+          "pct_valid": 0.6655
+        },
+        "major-damage": {
+          "pixels": 3128020,
+          "pct_valid": 0.7108
+        },
+        "destroyed": {
+          "pixels": 1273660,
+          "pct_valid": 0.2894
+        },
+        "un-classified": {
+          "pixels": 357899,
+          "pct_of_all": 0.0813
+        }
+      },
+      "raw_pixel_counts_0_to_4": [
+        416589608,
+        16124266,
+        2928467,
+        3128020,
+        1273660
+      ],
+      "audit": {
+        "gsd_min": 1.2525,
+        "gsd_max": 3.1467,
+        "gsd_mean": 2.2982,
+        "mean_abs_illum_diff_rgb": 6.83,
+        "pairs_with_gt_1pct_nodata": 88,
+        "geotransform_origin_shift_zero_count": 420,
+        "geotransform_origin_shift_nonzero_count": 0
+      }
+    },
+    "test": {
+      "split": "test",
+      "parent_image_pairs": 933,
+      "total_tiles": 3732,
+      "tiles_with_buildings": 2207,
+      "tiles_with_damage": 1185,
+      "empty_tiles": 1525,
+      "manifest_path": "D:\\DisasterEye_Data\\processed\\manifests\\test_manifest.csv",
+      "polygon_counts": {
+        "no-damage": 41427,
+        "minor-damage": 4798,
+        "major-damage": 3850,
+        "destroyed": 3775,
+        "un-classified": 1012
+      },
+      "invalid_polygons": 0,
+      "pixel_distribution": {
+        "background": {
+          "pixels": 920384155,
+          "pct_valid": 94.1462
+        },
+        "no-damage": {
+          "pixels": 43877456,
+          "pct_valid": 4.4882
+        },
+        "minor-damage": {
+          "pixels": 4748603,
+          "pct_valid": 0.4857
+        },
+        "major-damage": {
+          "pixels": 5531286,
+          "pct_valid": 0.5658
+        },
+        "destroyed": {
+          "pixels": 3070503,
+          "pct_valid": 0.3141
+        },
+        "un-classified": {
+          "pixels": 709405,
+          "pct_of_all": 0.0725
+        }
+      },
+      "raw_pixel_counts_0_to_4": [
+        920384155,
+        43877456,
+        4748603,
+        5531286,
+        3070503
+      ],
+      "audit": {
+        "gsd_min": 1.2525,
+        "gsd_max": 3.0246,
+        "gsd_mean": 2.3248,
+        "mean_abs_illum_diff_rgb": 7.38,
+        "pairs_with_gt_1pct_nodata": 170,
+        "geotransform_origin_shift_zero_count": 933,
+        "geotransform_origin_shift_nonzero_count": 0
+      }
+    }
+  }
+}
