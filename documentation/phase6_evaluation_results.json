@@ -1,0 +1,232 @@
+{
+  "unet": {
+    "model_kind": "unet",
+    "checkpoint_path": "c:\\Users\\priya\\Downloads\\DisasterEye\\model_checkpoints\\unet_smoke_test\\best_unet.pth",
+    "epoch_trained": 2,
+    "is_smoke_test": true,
+    "model_config": {
+      "architecture": "UNet",
+      "in_channels": 3,
+      "num_classes": 5,
+      "base_channels": 32,
+      "bilinear": true,
+      "dropout": 0.1,
+      "image_size": 256
+    },
+    "device": "cpu",
+    "eval_image_size": 256,
+    "tiles_evaluated": 20,
+    "total_dataset_tiles": 3732,
+    "is_partial_eval": true,
+    "inference_latency": {
+      "total_sec": 2.6241,
+      "ms_per_tile": 131.2,
+      "tiles_per_sec": 7.62
+    },
+    "metrics": {
+      "pixel_accuracy": 0.8998,
+      "mean_iou": 0.2345,
+      "foreground_mean_iou": 0.0127,
+      "macro_f1": 0.2552,
+      "foreground_macro_f1": 0.0245,
+      "per_class": {
+        "background": {
+          "iou": 0.8997,
+          "precision": 0.9953,
+          "recall": 0.9035,
+          "f1": 0.9472,
+          "support_pixels": 1299492
+        },
+        "no-damage": {
+          "iou": 0.0381,
+          "precision": 0.0395,
+          "recall": 0.5266,
+          "f1": 0.0735,
+          "support_pixels": 9826
+        },
+        "minor-damage": {
+          "iou": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_pixels": 1209
+        },
+        "major-damage": {
+          "iou": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_pixels": 0
+        },
+        "destroyed": {
+          "iou": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_pixels": 105
+        }
+      },
+      "confusion_matrix": [
+        [
+          1174137,
+          125353,
+          0,
+          2,
+          0
+        ],
+        [
+          4652,
+          5174,
+          0,
+          0,
+          0
+        ],
+        [
+          731,
+          478,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          105,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "siamese_unet": {
+    "model_kind": "siamese",
+    "checkpoint_path": "c:\\Users\\priya\\Downloads\\DisasterEye\\model_checkpoints\\siamese_smoke_test\\best_siamese_unet.pth",
+    "epoch_trained": 2,
+    "is_smoke_test": true,
+    "model_config": {
+      "architecture": "SiameseUNet",
+      "in_channels": 3,
+      "num_classes": 5,
+      "base_channels": 32,
+      "bilinear": true,
+      "dropout": 0.1,
+      "fusion_mode": "diff_cat",
+      "image_size": 256
+    },
+    "device": "cpu",
+    "eval_image_size": 256,
+    "tiles_evaluated": 20,
+    "total_dataset_tiles": 3732,
+    "is_partial_eval": true,
+    "inference_latency": {
+      "total_sec": 4.1396,
+      "ms_per_tile": 206.98,
+      "tiles_per_sec": 4.83
+    },
+    "metrics": {
+      "pixel_accuracy": 0.9915,
+      "mean_iou": 0.2479,
+      "foreground_mean_iou": 0.0,
+      "macro_f1": 0.2489,
+      "foreground_macro_f1": 0.0,
+      "per_class": {
+        "background": {
+          "iou": 0.9915,
+          "precision": 0.9915,
+          "recall": 1.0,
+          "f1": 0.9957,
+          "support_pixels": 1299492
+        },
+        "no-damage": {
+          "iou": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_pixels": 9826
+        },
+        "minor-damage": {
+          "iou": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_pixels": 1209
+        },
+        "major-damage": {
+          "iou": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_pixels": 0
+        },
+        "destroyed": {
+          "iou": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_pixels": 105
+        }
+      },
+      "confusion_matrix": [
+        [
+          1299492,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9826,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1209,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          105,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "charts": {
+    "iou_chart": "c:\\Users\\priya\\Downloads\\DisasterEye\\documentation\\evaluation_charts\\per_class_iou_comparison.png",
+    "f1_chart": "c:\\Users\\priya\\Downloads\\DisasterEye\\documentation\\evaluation_charts\\per_class_f1_comparison.png",
+    "confusion_chart": "c:\\Users\\priya\\Downloads\\DisasterEye\\documentation\\evaluation_charts\\confusion_matrices.png",
+    "training_chart": "c:\\Users\\priya\\Downloads\\DisasterEye\\documentation\\evaluation_charts\\training_curves_comparison.png",
+    "qualitative": {
+      "best": [
+        "c:\\Users\\priya\\Downloads\\DisasterEye\\documentation\\evaluation_charts\\example_predictions_best_0.png",
+        "c:\\Users\\priya\\Downloads\\DisasterEye\\documentation\\evaluation_charts\\example_predictions_best_1.png"
+      ],
+      "worst": [
+        "c:\\Users\\priya\\Downloads\\DisasterEye\\documentation\\evaluation_charts\\example_predictions_worst_0.png",
+        "c:\\Users\\priya\\Downloads\\DisasterEye\\documentation\\evaluation_charts\\example_predictions_worst_1.png"
+      ]
+    }
+  },
+  "report_md": "c:\\Users\\priya\\Downloads\\DisasterEye\\documentation\\phase6_evaluation_report.md"
+}
