@@ -33,10 +33,11 @@ dataset/test/*
 !dataset/test/.gitkeep
 
 # Model checkpoints & logs
-model_checkpoints/*.pth
-model_checkpoints/*.pt
-model_checkpoints/*.onnx
-model_checkpoints/*.ckpt
+model_checkpoints/
+*.pth
+*.pt
+*.onnx
+*.ckpt
 runs/
 mlruns/
 
