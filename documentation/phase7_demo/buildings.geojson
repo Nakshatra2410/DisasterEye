@@ -1,0 +1,206 @@
+{
+  "type": "FeatureCollection",
+  "crs": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]]",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -90.83764435634707,
+              14.4388623889849
+            ],
+            [
+              -90.83535094964562,
+              14.4388623889849
+            ],
+            [
+              -90.83535094964562,
+              14.43884892475769
+            ],
+            [
+              -90.83764435634707,
+              14.43884892475769
+            ],
+            [
+              -90.83764435634707,
+              14.4388623889849
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_id": 1,
+        "damage_label": "no-damage",
+        "damage_class_id": 1,
+        "mean_confidence": 0.2203,
+        "mean_entropy": 0.998,
+        "needs_manual_review": true,
+        "centroid_lon": -90.8365021,
+        "centroid_lat": 14.4388601
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -90.83764435634707,
+              14.438750187091483
+            ],
+            [
+              -90.83763986827134,
+              14.438750187091483
+            ],
+            [
+              -90.83763986827134,
+              14.43869633018264
+            ],
+            [
+              -90.83764435634707,
+              14.43869633018264
+            ],
+            [
+              -90.83764435634707,
+              14.438750187091483
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_id": 2,
+        "damage_label": "no-damage",
+        "damage_class_id": 1,
+        "mean_confidence": 0.2262,
+        "mean_entropy": 0.9964,
+        "needs_manual_review": true,
+        "centroid_lon": -90.8376421,
+        "centroid_lat": 14.4387233
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -90.83566511494718,
+              14.438494366774488
+            ],
+            [
+              -90.83550803229639,
+              14.438494366774488
+            ],
+            [
+              -90.83550803229639,
+              14.438346260275178
+            ],
+            [
+              -90.83566511494718,
+              14.438346260275178
+            ],
+            [
+              -90.83566511494718,
+              14.438494366774488
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_id": 3,
+        "damage_label": "no-damage",
+        "damage_class_id": 1,
+        "mean_confidence": 0.2213,
+        "mean_entropy": 0.9978,
+        "needs_manual_review": true,
+        "centroid_lon": -90.8355821,
+        "centroid_lat": 14.4384103
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -90.83555291305376,
+              14.438337284123705
+            ],
+            [
+              -90.83549905614493,
+              14.438337284123705
+            ],
+            [
+              -90.83549905614493,
+              14.438283427214865
+            ],
+            [
+              -90.83555291305376,
+              14.438283427214865
+            ],
+            [
+              -90.83555291305376,
+              14.438337284123705
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_id": 4,
+        "damage_label": "no-damage",
+        "damage_class_id": 1,
+        "mean_confidence": 0.221,
+        "mean_entropy": 0.9977,
+        "needs_manual_review": true,
+        "centroid_lon": -90.8355286,
+        "centroid_lat": 14.4383057
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -90.83764435634707,
+              14.438310355669284
+            ],
+            [
+              -90.83763986827134,
+              14.438310355669284
+            ],
+            [
+              -90.83763986827134,
+              14.43824752260897
+            ],
+            [
+              -90.83764435634707,
+              14.43824752260897
+            ],
+            [
+              -90.83764435634707,
+              14.438310355669284
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_id": 5,
+        "damage_label": "no-damage",
+        "damage_class_id": 1,
+        "mean_confidence": 0.2264,
+        "mean_entropy": 0.9964,
+        "needs_manual_review": true,
+        "centroid_lon": -90.8376421,
+        "centroid_lat": 14.4382789
+      }
+    }
+  ]
+}

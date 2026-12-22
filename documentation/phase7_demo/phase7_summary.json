@@ -1,0 +1,136 @@
+{
+  "tile_id": "guatemala-volcano_00000003_r0_c0",
+  "model_kind": "unet",
+  "is_smoke_test": true,
+  "georeferenced": true,
+  "geojson_feature_count": 5,
+  "assessment": {
+    "total_buildings": 5,
+    "affected_buildings": 0,
+    "affected_percentage": 0.0,
+    "manual_review_count": 5,
+    "counts": {
+      "no-damage": 5,
+      "minor-damage": 0,
+      "major-damage": 0,
+      "destroyed": 0
+    },
+    "percentages": {
+      "no-damage": 100.0,
+      "minor-damage": 0.0,
+      "major-damage": 0.0,
+      "destroyed": 0.0
+    },
+    "mean_image_entropy": 0.998,
+    "confidence_note": "Confidence and entropy values are uncalibrated softmax indicators used to flag ambiguous regions for human review, not calibrated probabilities.",
+    "buildings": [
+      {
+        "building_id": 1,
+        "damage_class_id": 1,
+        "damage_label": "no-damage",
+        "area_pixels": 1028,
+        "bbox": [
+          0,
+          0,
+          511,
+          3
+        ],
+        "centroid": [
+          254.51,
+          0.51
+        ],
+        "mean_confidence": 0.2203,
+        "mean_entropy": 0.998,
+        "prob_margin": 0.0033,
+        "needs_manual_review": true,
+        "review_reason": "high_entropy (1.00), narrow_class_margin (0.00)"
+      },
+      {
+        "building_id": 2,
+        "damage_class_id": 1,
+        "damage_label": "no-damage",
+        "area_pixels": 26,
+        "bbox": [
+          0,
+          25,
+          1,
+          37
+        ],
+        "centroid": [
+          0.5,
+          31.0
+        ],
+        "mean_confidence": 0.2262,
+        "mean_entropy": 0.9964,
+        "prob_margin": 0.0011,
+        "needs_manual_review": true,
+        "review_reason": "high_entropy (1.00), narrow_class_margin (0.00), small_footprint (26px)"
+      },
+      {
+        "building_id": 3,
+        "damage_class_id": 1,
+        "damage_label": "no-damage",
+        "area_pixels": 607,
+        "bbox": [
+          441,
+          82,
+          476,
+          115
+        ],
+        "centroid": [
+          459.49,
+          100.73
+        ],
+        "mean_confidence": 0.2213,
+        "mean_entropy": 0.9978,
+        "prob_margin": 0.0042,
+        "needs_manual_review": true,
+        "review_reason": "high_entropy (1.00), narrow_class_margin (0.00)"
+      },
+      {
+        "building_id": 4,
+        "damage_class_id": 1,
+        "damage_label": "no-damage",
+        "area_pixels": 115,
+        "bbox": [
+          466,
+          117,
+          478,
+          129
+        ],
+        "centroid": [
+          471.41,
+          124.03
+        ],
+        "mean_confidence": 0.221,
+        "mean_entropy": 0.9977,
+        "prob_margin": 0.0014,
+        "needs_manual_review": true,
+        "review_reason": "high_entropy (1.00), narrow_class_margin (0.00)"
+      },
+      {
+        "building_id": 5,
+        "damage_class_id": 1,
+        "damage_label": "no-damage",
+        "area_pixels": 30,
+        "bbox": [
+          0,
+          123,
+          1,
+          137
+        ],
+        "centroid": [
+          0.5,
+          130.0
+        ],
+        "mean_confidence": 0.2264,
+        "mean_entropy": 0.9964,
+        "prob_margin": 0.0011,
+        "needs_manual_review": true,
+        "review_reason": "high_entropy (1.00), narrow_class_margin (0.00), small_footprint (30px)"
+      }
+    ]
+  },
+  "explainability_target_class": "no-damage",
+  "explainability_disclaimer": "Grad-CAM visualizes feature sensitivity for the selected class and is an interpretability cue only; it does not guarantee prediction correctness."
+}
