@@ -5,11 +5,13 @@ ONLY when verified geotransform/CRS metadata exists (never fabricates coordinate
 from __future__ import annotations
 
 import json
+import warnings
 from pathlib import Path
 from typing import Any
 
 import rasterio
 from affine import Affine
+from rasterio.errors import NotGeoreferencedWarning
 
 
 def lookup_xview_geotransform(
@@ -35,9 +37,11 @@ def extract_geotransform_from_image(image_path: Path) -> tuple[Affine, str] | No
     if not image_path.exists():
         return None
     try:
-        with rasterio.open(image_path) as src:
-            if src.crs is not None and src.transform != Affine.identity():
-                return src.transform, src.crs.to_string()
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore", NotGeoreferencedWarning)
+            with rasterio.open(image_path) as src:
+                if src.crs is not None and src.transform != Affine.identity():
+                    return src.transform, src.crs.to_string()
     except Exception:
         return None
     return None
