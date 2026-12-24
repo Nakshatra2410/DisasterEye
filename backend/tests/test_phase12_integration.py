@@ -32,7 +32,7 @@ def _png_bytes(w: int = 128, h: int = 128, color: tuple[int, int, int] = (70, 10
 def test_geotiff_geotransform_extraction_and_plain_png(tmp_path: Path) -> None:
     tif_path = tmp_path / "geo.tif"
     arr = np.full((3, 32, 32), 120, dtype=np.uint8)
-    transform = Affine.translation(-95.5, 29.8) * Affine.scale(0.0001, -0.0001)
+    transform = Affine.translation(-95.5, 29.8) @ Affine.scale(0.0001, -0.0001)
     with rasterio.open(
         tif_path,
         "w",
