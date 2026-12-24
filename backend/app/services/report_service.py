@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import io
 from pathlib import Path
 from typing import Any
 
+from PIL import Image as PILImage
 from reportlab.graphics.charts.barcharts import VerticalBarChart
 from reportlab.graphics.shapes import Drawing
 from reportlab.lib import colors
@@ -132,7 +134,14 @@ def generate_pdf_report(
     cap_cells: list[Any] = []
     for caption, img_p in img_specs:
         if img_p.exists():
-            img_cells.append(RLImage(str(img_p), width=1.65 * inch, height=1.65 * inch))
+            # Downscale large PNGs into crisp JPEG thumbnails so PDFs stay compact (<300 KB)
+            with PILImage.open(img_p) as pil_im:
+                thumb = pil_im.convert("RGB")
+                thumb.thumbnail((480, 480))
+                buf = io.BytesIO()
+                thumb.save(buf, format="JPEG", quality=85, optimize=True)
+                buf.seek(0)
+            img_cells.append(RLImage(buf, width=1.65 * inch, height=1.65 * inch))
             cap_cells.append(Paragraph(f"<b>{caption}</b>", body_style))
     if img_cells:
         img_table = Table([img_cells, cap_cells], colWidths=[1.75 * inch] * len(img_cells))
