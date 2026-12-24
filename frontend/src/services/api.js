@@ -61,6 +61,11 @@ export async function fetchAnalysisStatistics(analysisId) {
   return data;
 }
 
+export async function fetchEvaluationSummary() {
+  const { data } = await client.get('/api/evaluation-summary');
+  return data;
+}
+
 export function getPdfReportUrl(analysisId) {
   return `${API_BASE}/api/report/${analysisId}`;
 }

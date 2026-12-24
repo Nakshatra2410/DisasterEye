@@ -26,10 +26,19 @@ export default function MapPage() {
 
     if (isGeo) {
       const map = L.map(mapContainerRef.current, { zoomControl: true }).setView([0, 0], 2);
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; OpenStreetMap &copy; CARTO',
-        maxZoom: 20,
-      }).addTo(map);
+      const osmLayer = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors',
+        maxZoom: 19,
+      });
+      const satLayer = L.tileLayer(
+        'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+        {
+          attribution: 'Tiles &copy; Esri',
+          maxZoom: 19,
+        }
+      );
+      satLayer.addTo(map);
+      L.control.layers({ 'Satellite Imagery': satLayer, 'OpenStreetMap': osmLayer }).addTo(map);
 
       const layer = L.geoJSON(currentResult.geojson, {
         style: (feature) => {

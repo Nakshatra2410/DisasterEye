@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
 from typing import Any
 
 from fastapi import APIRouter, BackgroundTasks, Depends, File, HTTPException, Response, UploadFile, status
@@ -300,3 +302,16 @@ def get_analysis_artifact(
     """Serve stored input images, masks, overlays, Grad-CAMs, or GeoJSON artifacts safely."""
     file_path = storage.safe_artifact_path(analysis_id, filename)
     return FileResponse(path=str(file_path))
+
+
+@router.get("/evaluation-summary")
+def get_evaluation_summary() -> dict[str, Any]:
+    """Return Phase 6 held-out test comparison results if generated."""
+    eval_path = Path("documentation/phase6_evaluation_results.json")
+    if not eval_path.is_file():
+        return {"available": False}
+    try:
+        data = json.loads(eval_path.read_text(encoding="utf-8"))
+        return {"available": True, **data}
+    except Exception:
+        return {"available": False}
